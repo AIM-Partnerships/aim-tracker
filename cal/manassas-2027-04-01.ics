@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aviation Institute of Maintenance//Career Fairs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AIM Manassas Career Fair
+BEGIN:VEVENT
+UID:aim-manassas-20270401@aim-partnerships.github.io
+DTSTAMP:20261130T180000Z
+DTSTART:20270401T173000Z
+DTEND:20270401T213000Z
+SUMMARY:AIM Manassas Career Fair (Day 1)
+LOCATION:Aviation Institute of Maintenance\, 10640 Davidson Place\, Manassa
+ s\, VA 20109
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 12:30 PM (Thu) / 10:00 AM (Fri). Register b
+ y Thu\, Mar 18: https://aim-partnerships.github.io/aim-tracker/careerfairs
+ .html Questions: David Brown\, dabrown@aviation.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aim-manassas-20270402@aim-partnerships.github.io
+DTSTAMP:20261130T180000Z
+DTSTART:20270402T150000Z
+DTEND:20270402T180000Z
+SUMMARY:AIM Manassas Career Fair (Day 2)
+LOCATION:Aviation Institute of Maintenance\, 10640 Davidson Place\, Manassa
+ s\, VA 20109
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 12:30 PM (Thu) / 10:00 AM (Fri). Register b
+ y Thu\, Mar 18: https://aim-partnerships.github.io/aim-tracker/careerfairs
+ .html Questions: David Brown\, dabrown@aviation.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+END:VCALENDAR

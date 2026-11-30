@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aviation Institute of Maintenance//Career Fairs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AIM Kansas City Career Fair
+BEGIN:VEVENT
+UID:aim-kansascity-20270408@aim-partnerships.github.io
+DTSTAMP:20261130T180000Z
+DTSTART:20270408T190000Z
+DTEND:20270408T220000Z
+SUMMARY:AIM Kansas City Career Fair
+LOCATION:Aviation Institute of Maintenance\, 4100 Raytown Road\, Kansas Cit
+ y\, MO 64129
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 1:00 PM. Register by Thu\, Mar 25: https://
+ aim-partnerships.github.io/aim-tracker/careerfairs.html Questions: Vanessa
+  Jarecki\, vjarecki@aviationmaintenance.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+END:VCALENDAR

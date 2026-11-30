@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aviation Institute of Maintenance//Career Fairs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AIM Dallas Career Fair
+BEGIN:VEVENT
+UID:aim-dallas-20270421@aim-partnerships.github.io
+DTSTAMP:20261130T180000Z
+DTSTART:20270421T190000Z
+DTEND:20270421T220000Z
+SUMMARY:AIM Dallas Career Fair
+LOCATION:Aviation Institute of Maintenance\, 400 E. Airport Freeway\, Irvin
+ g\, TX 75062
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 1:00 PM. Register by Wed\, Apr 7: https://a
+ im-partnerships.github.io/aim-tracker/careerfairs.html Questions: Maci Veg
+ a\, mvega@aviationmaintenance.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+END:VCALENDAR

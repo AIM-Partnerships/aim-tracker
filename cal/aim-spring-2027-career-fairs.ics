@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:AIM Spring 2027 Career Fairs
 BEGIN:VEVENT
 UID:aim-atlanta-20270127@aim-partnerships.github.io
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T210000Z
 DTSTART:20270127T163000Z
 DTEND:20270127T193000Z
 SUMMARY:AIM Atlanta Career Fair
@@ -19,8 +19,36 @@ DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
 URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
+UID:aim-phoenix-20270217@aim-partnerships.github.io
+DTSTAMP:20261130T210000Z
+DTSTART:20270218T000000Z
+DTEND:20270218T030000Z
+SUMMARY:AIM Phoenix Career Fair (Evening)
+LOCATION:Aviation Institute of Maintenance\, 4025 S. 32nd Street\, Phoenix\
+ , AZ 85040
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 4:00 PM (Wed) / 9:00 AM (Thu). Register by 
+ Wed\, Feb 3: https://aim-partnerships.github.io/aim-tracker/careerfairs.ht
+ ml Questions: Rachel Strelka\, rstrelka@aviationmaintenance.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aim-phoenix-20270218@aim-partnerships.github.io
+DTSTAMP:20261130T210000Z
+DTSTART:20270218T170000Z
+DTEND:20270218T200000Z
+SUMMARY:AIM Phoenix Career Fair (Day)
+LOCATION:Aviation Institute of Maintenance\, 4025 S. 32nd Street\, Phoenix\
+ , AZ 85040
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 4:00 PM (Wed) / 9:00 AM (Thu). Register by 
+ Wed\, Feb 3: https://aim-partnerships.github.io/aim-tracker/careerfairs.ht
+ ml Questions: Rachel Strelka\, rstrelka@aviationmaintenance.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+BEGIN:VEVENT
 UID:aim-houston-20270303@aim-partnerships.github.io
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T210000Z
 DTSTART:20270303T190000Z
 DTEND:20270303T230000Z
 SUMMARY:AIM Houston Career Fair
@@ -34,7 +62,7 @@ URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-lasvegas-20270324@aim-partnerships.github.io
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T210000Z
 DTSTART:20270325T000000Z
 DTEND:20270325T020000Z
 SUMMARY:AIM Las Vegas Career Fair (Evening)
@@ -48,7 +76,7 @@ URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-lasvegas-20270325@aim-partnerships.github.io
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T210000Z
 DTSTART:20270325T180000Z
 DTEND:20270325T200000Z
 SUMMARY:AIM Las Vegas Career Fair (Day)
@@ -62,7 +90,7 @@ URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-manassas-20270401@aim-partnerships.github.io
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T210000Z
 DTSTART:20270401T173000Z
 DTEND:20270401T213000Z
 SUMMARY:AIM Manassas Career Fair (Day 1)
@@ -76,7 +104,7 @@ URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-manassas-20270402@aim-partnerships.github.io
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T210000Z
 DTSTART:20270402T150000Z
 DTEND:20270402T180000Z
 SUMMARY:AIM Manassas Career Fair (Day 2)
@@ -90,7 +118,7 @@ URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-kansascity-20270408@aim-partnerships.github.io
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T210000Z
 DTSTART:20270408T190000Z
 DTEND:20270408T220000Z
 SUMMARY:AIM Kansas City Career Fair
@@ -104,7 +132,7 @@ URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-fremont-20270420@aim-partnerships.github.io
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T210000Z
 DTSTART:20270420T210000Z
 DTEND:20270421T000000Z
 SUMMARY:AIM Fremont Career Fair
@@ -118,7 +146,7 @@ URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-dallas-20270421@aim-partnerships.github.io
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T210000Z
 DTSTART:20270421T190000Z
 DTEND:20270421T220000Z
 SUMMARY:AIM Dallas Career Fair
@@ -132,7 +160,7 @@ URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-atlanta-20270512@aim-partnerships.github.io
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T210000Z
 DTSTART:20270512T153000Z
 DTEND:20270512T183000Z
 SUMMARY:AIM Atlanta Career Fair
@@ -146,7 +174,7 @@ URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
 UID:aim-orlando-20270519@aim-partnerships.github.io
-DTSTAMP:20261130T180000Z
+DTSTAMP:20261130T210000Z
 DTSTART:20270519T163000Z
 DTEND:20270519T213000Z
 SUMMARY:AIM Orlando Career Fair

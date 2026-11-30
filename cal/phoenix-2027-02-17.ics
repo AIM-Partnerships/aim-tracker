@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aviation Institute of Maintenance//Career Fairs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AIM Phoenix Career Fair
+BEGIN:VEVENT
+UID:aim-phoenix-20270217@aim-partnerships.github.io
+DTSTAMP:20261130T210000Z
+DTSTART:20270218T000000Z
+DTEND:20270218T030000Z
+SUMMARY:AIM Phoenix Career Fair (Evening)
+LOCATION:Aviation Institute of Maintenance\, 4025 S. 32nd Street\, Phoenix\
+ , AZ 85040
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 4:00 PM (Wed) / 9:00 AM (Thu). Register by 
+ Wed\, Feb 3: https://aim-partnerships.github.io/aim-tracker/careerfairs.ht
+ ml Questions: Rachel Strelka\, rstrelka@aviationmaintenance.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aim-phoenix-20270218@aim-partnerships.github.io
+DTSTAMP:20261130T210000Z
+DTSTART:20270218T170000Z
+DTEND:20270218T200000Z
+SUMMARY:AIM Phoenix Career Fair (Day)
+LOCATION:Aviation Institute of Maintenance\, 4025 S. 32nd Street\, Phoenix\
+ , AZ 85040
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 4:00 PM (Wed) / 9:00 AM (Thu). Register by 
+ Wed\, Feb 3: https://aim-partnerships.github.io/aim-tracker/careerfairs.ht
+ ml Questions: Rachel Strelka\, rstrelka@aviationmaintenance.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+END:VCALENDAR

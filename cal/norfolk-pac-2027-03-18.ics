@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aviation Institute of Maintenance//Career Fairs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AIM Norfolk PAC Meeting
+BEGIN:VEVENT
+UID:aim-norfolk-pac-20270318@aim-partnerships.github.io
+DTSTAMP:20261201T223000Z
+DTSTART:20270318T130000Z
+DTEND:20270318T140000Z
+SUMMARY:AIM Norfolk PAC Meeting
+LOCATION:Aviation Institute of Maintenance\, 2329 E. Little Creek Road\, No
+ rfolk\, VA 23518
+DESCRIPTION:Program Advisory Committee meeting at AIM Norfolk\, the morning
+  of the career fair's Day 2. Employers tour the campus\, review the curric
+ ulum and share feedback on workforce needs\, skills gaps and hiring expect
+ ations. Breakfast provided. RSVP on the career fair registration form: htt
+ ps://aim-partnerships.github.io/aim-tracker/careerfairs.html Questions: Ke
+ yana Brown\, kabrown@aviationmaintenance.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+END:VCALENDAR

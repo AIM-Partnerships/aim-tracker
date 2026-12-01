@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aviation Institute of Maintenance//Career Fairs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AIM Norfolk Career Fair
+BEGIN:VEVENT
+UID:aim-norfolk-20270317@aim-partnerships.github.io
+DTSTAMP:20261201T150000Z
+DTSTART:20270317T210000Z
+DTEND:20270317T230000Z
+SUMMARY:AIM Norfolk Career Fair (Evening)
+LOCATION:Aviation Institute of Maintenance\, 2329 E. Little Creek Road\, No
+ rfolk\, VA 23518
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 4:00 PM (Wed) / 10:00 AM (Thu). Register by
+  Wed\, Mar 3: https://aim-partnerships.github.io/aim-tracker/careerfairs.h
+ tml Questions: Keyana Brown\, kabrown@aviationmaintenance.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aim-norfolk-20270318@aim-partnerships.github.io
+DTSTAMP:20261201T150000Z
+DTSTART:20270318T150000Z
+DTEND:20270318T170000Z
+SUMMARY:AIM Norfolk Career Fair (Day)
+LOCATION:Aviation Institute of Maintenance\, 2329 E. Little Creek Road\, No
+ rfolk\, VA 23518
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 4:00 PM (Wed) / 10:00 AM (Thu). Register by
+  Wed\, Mar 3: https://aim-partnerships.github.io/aim-tracker/careerfairs.h
+ tml Questions: Keyana Brown\, kabrown@aviationmaintenance.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+END:VCALENDAR

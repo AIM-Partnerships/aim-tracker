@@ -117,6 +117,20 @@ DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
 URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
+UID:aim-philadelphia-20270331@aim-partnerships.github.io
+DTSTAMP:20261201T190000Z
+DTSTART:20270331T170000Z
+DTEND:20270331T210000Z
+SUMMARY:AIM Philadelphia Career Fair
+LOCATION:Aviation Institute of Maintenance\, 3001 Grant Avenue\, Philadelph
+ ia\, PA 19114
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 12:00 PM. Register by Wed\, Mar 17: https:/
+ /aim-partnerships.github.io/aim-tracker/careerfairs.html Questions: Kelvin
+  Choice\, kchoice@aviation.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+BEGIN:VEVENT
 UID:aim-manassas-20270401@aim-partnerships.github.io
 DTSTAMP:20261130T210000Z
 DTSTART:20270401T173000Z
@@ -184,6 +198,20 @@ DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
   to exhibit. Employer check-in 1:00 PM. Register by Wed\, Apr 7: https://a
  im-partnerships.github.io/aim-tracker/careerfairs.html Questions: Maci Veg
  a\, mvega@aviationmaintenance.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aim-teterboro-20270428@aim-partnerships.github.io
+DTSTAMP:20261201T190000Z
+DTSTART:20270428T180000Z
+DTEND:20270428T230000Z
+SUMMARY:AIM Teterboro Career Fair
+LOCATION:Aviation Institute of Maintenance\, 459 State Route 17\, Hasbrouck
+  Heights\, NJ 07604
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 1:00 PM. Register by Wed\, Apr 14: https://
+ aim-partnerships.github.io/aim-tracker/careerfairs.html Questions: Michell
+ e Morales\, mimorales@aviation.edu
 URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT

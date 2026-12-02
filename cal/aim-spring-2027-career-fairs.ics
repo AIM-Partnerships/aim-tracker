@@ -19,6 +19,20 @@ DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
 URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
 END:VEVENT
 BEGIN:VEVENT
+UID:aim-charlotte-20270211@aim-partnerships.github.io
+DTSTAMP:20261202T173000Z
+DTSTART:20270211T180000Z
+DTEND:20270211T230000Z
+SUMMARY:AIM Charlotte Career Fair
+LOCATION:Aviation Institute of Maintenance\, 7421 E. Independence Boulevard
+ \, Charlotte\, NC 28227
+DESCRIPTION:Aviation Institute of Maintenance employer career fair. No cost
+  to exhibit. Employer check-in 12:00 PM. Register by Thu\, Jan 28: https:/
+ /aim-partnerships.github.io/aim-tracker/careerfairs.html Questions: Sheldo
+ n Bartley\, sbartley@aviation.edu
+URL:https://aim-partnerships.github.io/aim-tracker/careerfairs.html
+END:VEVENT
+BEGIN:VEVENT
 UID:aim-phoenix-20270217@aim-partnerships.github.io
 DTSTAMP:20261130T210000Z
 DTSTART:20270218T000000Z
